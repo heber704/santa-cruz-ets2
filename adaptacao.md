@@ -1,6 +1,6 @@
 # Arte da pintura
 
-A [matriz vetorial](Santa_Cruz_41527.svg) contém as duas laterais, a dianteira e a traseira do Scania Touring de 12,9 m. Os letreiros usam curvas vetoriais e os textos auxiliares usam DejaVu Sans.
+A [matriz vetorial](Santa_Cruz_41527.svg) contém as duas laterais, a dianteira e a traseira do Scania Touring HD de 12,9 m (4×2). Os letreiros usam curvas vetoriais e os textos auxiliares usam DejaVu Sans.
 
 | Elemento | Especificação |
 | --- | --- |
