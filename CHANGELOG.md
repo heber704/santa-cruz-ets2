@@ -1,9 +1,9 @@
-# Santa Cruz 41527
+# Lançamentos da coleção Santa Cruz
 
-## 1.0
+## [41527 · 1.0](https://github.com/heber704/santa-cruz-ets2/releases/tag/v1.0)
 
-Pintura para o Scania Touring HD de 12,9 m (4×2) da DLC Coaches, com textura de 4096 × 2048 px.
+Scania Touring HD · 12,9 m · 4×2, dois eixos. Pintura testada no ETS2 e distribuída em pacote independente. [Instalação e galeria](scania/41527/)
 
-Pintura testada no ETS2. O Gerenciador de Mods e a oficina exibem **Santa Cruz 41527 - Touring 12.9 m 4x2 1.0**.
+## [41528 · 1.0](https://github.com/heber704/santa-cruz-ets2/releases/tag/41528-v1.0)
 
-[Instalação e compatibilidade](README.md)
+Scania Touring HD · 13,7 m · 6×2/4, três eixos. Pintura testada no ETS2 e distribuída em pacote independente. [Instalação e galeria](scania/41528/)

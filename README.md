@@ -1,62 +1,42 @@
-<div align="center">
+# Santa Cruz | Euro Truck Simulator 2
 
-<img src="santa-cruz-41527.webp" width="100%" alt="Santa Cruz 41527 — versão 1.0. Scania Touring de 12,9 m visto de quatro ângulos no Euro Truck Simulator 2.">
+Pinturas da Viação Santa Cruz adaptadas aos ônibus da DLC **Coaches**. Escolha o arquivo pela carroceria do seu Scania Touring HD. As duas pinturas podem ficar ativas no mesmo perfil.
 
-### [Baixar a pintura 1.0 (.scs)](https://github.com/heber704/santa-cruz-ets2/releases/download/v1.0/Santa_Cruz_41527_Touring_129_4x2_1.0.scs)
+## Downloads
 
-[Instalação](#instalação) &nbsp; · &nbsp; [Galeria](#galeria) &nbsp; · &nbsp; [Suporte](https://github.com/heber704/santa-cruz-ets2/issues)
-
-</div>
-
-## Santa Cruz 41527
-
-Pintura brasileira para o **Scania Touring** da DLC Coaches do Euro Truck Simulator 2. O vermelho da Viação Santa Cruz acompanha a linha das janelas, com letreiro branco, faixas prateadas e o prefixo 41527 na frente, nas laterais e na traseira.
-
-| Compatibilidade | Especificação |
-| --- | --- |
-| Veículo | Scania Touring HD · 12,9 m · 4×2 (dois eixos) |
-| Requisito | Euro Truck Simulator 2 com a DLC Coaches |
-| Versões do jogo declaradas no pacote | 1.61.x e 1.62.x |
-| Textura | 4096 × 2048 px · DDS BC7 sRGB |
+| Prefixo | Carroceria | Eixos | Download |
+| --- | --- | --- | --- |
+| [41527](scania/41527/) | Scania Touring HD · 12,9 m · 4×2 | Dois | [1.0 · .scs](https://github.com/heber704/santa-cruz-ets2/releases/download/v1.0/Santa_Cruz_41527_Touring_129_4x2_1.0.scs) |
+| [41528](scania/41528/) | Scania Touring HD · 13,7 m · 6×2/4 | Três | [1.0 · .scs](https://github.com/heber704/santa-cruz-ets2/releases/download/41528-v1.0/Santa_Cruz_41528_Touring_137_6x2_1.0.scs) |
 
 ## Instalação
 
-1. [Baixe o arquivo Santa_Cruz_41527_Touring_129_4x2_1.0.scs](https://github.com/heber704/santa-cruz-ets2/releases/download/v1.0/Santa_Cruz_41527_Touring_129_4x2_1.0.scs) e mantenha a extensão `.scs`.
-2. No Windows, mova qualquer cópia anterior do 41527 para fora da pasta de mods. Copie o novo arquivo para `Documentos\Euro Truck Simulator 2\mod`.
-3. Abra o **Gerenciador de Mods**, ative **Santa Cruz 41527 - Touring 12.9 m 4x2 1.0** e confirme.
-4. Na oficina, escolha a pintura para o Scania Touring de **12,9 m e configuração 4×2**.
+1. Baixe o `.scs` da tabela. Mantenha apenas uma cópia de cada prefixo na pasta `Documentos\Euro Truck Simulator 2\mod`.
+2. Ative a pintura no **Gerenciador de Mods** e confirme.
+3. Na oficina, selecione o Touring HD na configuração indicada e aplique a pintura.
 
-<details>
-<summary>A pintura não apareceu na oficina?</summary>
-
-Confira se a DLC Coaches está instalada, se o arquivo está diretamente na pasta de mods e se o perfil ativo usa a carroceria indicada. Se o problema continuar, [abra um chamado](https://github.com/heber704/santa-cruz-ets2/issues/new) com a versão do ETS2 e uma captura da configuração do veículo.
-
-</details>
+Os dois pacotes declaram compatibilidade com ETS2 1.61.x e 1.62.x. É preciso instalar a DLC Coaches.
 
 ## Galeria
 
-[Frente esquerda](scania-frente.webp) · [Frente direita](scania-frente-direita.webp) · [Traseira esquerda](scania-traseira.webp) · [Traseira direita](scania-traseira-direita.webp)
+Clique na imagem para abrir as quatro capturas, a ficha técnica e a arte editável de cada ônibus.
 
-[Arte vetorial](Santa_Cruz_41527.svg) · [Ficha da pintura](adaptacao.md)
+[![Scania Touring HD · 12,9 m · 4×2 · Santa Cruz 41527](scania/41527/imagens/santa-cruz-41527.webp)](scania/41527/)
 
-<details>
-<summary>Verificação de integridade</summary>
+[![Scania Touring HD · 13,7 m · 6×2/4 · Santa Cruz 41528](scania/41528/imagens/santa-cruz-41528.webp)](scania/41528/)
 
-O pacote na raiz do repositório mantém o nome curto `Santa_Cruz_41527_1.0.scs` para preservar links diretos. Ele é idêntico ao arquivo da [versão 1.0](https://github.com/heber704/santa-cruz-ets2/releases/tag/v1.0). Instale apenas uma cópia.
+## Integridade
 
-O arquivo [SHA256SUMS](SHA256SUMS) contém a soma de verificação do pacote. Para conferir o download, abra a pasta do repositório completo e execute com Python 3.9 ou superior.
+Com o repositório completo e Python 3.9 ou superior, execute na pasta principal.
 
 ```sh
 python validar.py
 ```
 
-O [validador](validar.py) confere o SHA-256, o CRC dos arquivos internos, a referência da pintura e o tamanho dos 13 níveis de resolução da textura.
+O [validador](validar.py) confere o [SHA-256](SHA256SUMS), o CRC, a máscara da pintura e os 13 níveis da textura BC7. O arquivo com nome curto na raiz preserva o link original do 41527. Ele é idêntico ao pacote 4×2 da tabela.
 
-</details>
+[Arte e adaptação](adaptacao.md) · [Lançamentos](CHANGELOG.md) · [Relatar um problema](https://github.com/heber704/santa-cruz-ets2/issues)
 
----
-
-**Heber1Chinchete** · [@heber704](https://github.com/heber704) · Base preparada no Holymod Studio.
+**Heber1Chinchete** · [@heber704](https://github.com/Heber704) · Base preparada no Holymod Studio.
 
 Projeto independente de fã, sem vínculo oficial com Viação Santa Cruz, Scania ou SCS Software.
-
