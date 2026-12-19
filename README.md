@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="santa-cruz-41527.webp" width="100%" alt="Santa Cruz 41527 — versão 1.0. Scania Touring de 12,9 m visto de frente e de trás no Euro Truck Simulator 2.">
+<img src="santa-cruz-41527.webp" width="100%" alt="Santa Cruz 41527 — versão 1.0. Scania Touring de 12,9 m visto de quatro ângulos no Euro Truck Simulator 2.">
 
 ### [Baixar a pintura 1.0 (.scs)](https://github.com/heber704/santa-cruz-ets2/raw/refs/heads/main/Santa_Cruz_41527_1.0.scs)
 
@@ -35,7 +35,9 @@ Confira se a DLC Coaches está instalada, se o arquivo está diretamente na past
 
 ## Galeria
 
-[Frente e lateral](scania-frente.webp) · [Traseira e lateral](scania-traseira.webp) · [Arte vetorial](Santa_Cruz_41527.svg)
+[Frente esquerda](scania-frente.webp) · [Frente direita](scania-frente-direita.webp) · [Traseira esquerda](scania-traseira.webp) · [Traseira direita](scania-traseira-direita.webp)
+
+[Arte vetorial](Santa_Cruz_41527.svg)
 
 <details>
 <summary>Verificação de integridade</summary>
@@ -55,3 +57,4 @@ O [validador](validar.py) confere o SHA-256, o CRC dos arquivos internos, a refe
 **Heber1Chinchete** · [@heber704](https://github.com/heber704) · Base preparada no Holymod Studio.
 
 Projeto independente de fã, sem vínculo oficial com Viação Santa Cruz, Scania ou SCS Software.
+
