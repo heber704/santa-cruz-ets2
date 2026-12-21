@@ -6,7 +6,7 @@ Scania Touring HD · 12,9 m · 4×2, dois eixos. Pintura com painel traseiro fec
 
 ## [41528 · 1.0](https://github.com/heber704/santa-cruz-ets2/releases/tag/41528-v1.0)
 
-Scania Touring HD · 13,7 m · 6×2/4, três eixos. Pintura testada no ETS2 e distribuída em pacote independente. [Instalação e galeria](scania/41528/)
+Scania Touring HD · 13,7 m · 6×2/4, três eixos. Painel traseiro fechado, retrovisores vermelhos e 57 poltronas com capas Santa Cruz e estofamento geométrico. [Instalação e galeria](scania/41528/)
 
 ## [41529 · 1.0](https://github.com/heber704/santa-cruz-ets2/releases/tag/41529-v1.0)
 

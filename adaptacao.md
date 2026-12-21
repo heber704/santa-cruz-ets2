@@ -1,6 +1,6 @@
 # Arte da pintura
 
-Cada carroceria tem uma matriz com as duas laterais, a frente e a traseira. O 41527 usa o letreiro da Santa Cruz incorporado ao SVG e uma textura própria para o painel traseiro. Os textos auxiliares usam DejaVu Sans.
+Cada carroceria tem uma matriz com as duas laterais, a frente e a traseira. O 41527 e o 41528 usam o letreiro da Santa Cruz incorporado ao SVG e uma textura própria para o painel traseiro. Os textos auxiliares usam DejaVu Sans.
 
 | Prefixo | Matriz | Encaixe da faixa prata |
 | --- | --- | --- |

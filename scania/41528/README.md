@@ -15,6 +15,18 @@ Pintura testada no ETS2 para o **Scania Touring HD · 13,7 m · 6×2/4** (três 
 3. No Gerenciador de Mods, ative **Santa Cruz 41528 - Touring 13.7 m 6x2/4 1.0** e confirme.
 4. Na oficina, selecione a carroceria de 13,7 m e escolha a pintura Santa Cruz 41528.
 
+## Acessórios
+
+A pintura seleciona a entrada de ar e o para-choque pintados, os retrovisores vermelhos e o emblema traseiro SCANIA. O painel fechado e a tampa vermelha do ar-condicionado usam o encaixe dos avisos de ponto cego. Trocar essa peça remove os dois acabamentos e os avisos originais podem ficar ocultos.
+
+**Atenção** — A cabine externa é compartilhada com outros Touring de 13,7 m. Outras pinturas podem ficar com uma abertura traseira enquanto o mod estiver ativo. Desative-o ao trocar de pintura.
+
+## Interior
+
+As 57 poltronas têm estofamento grafite com padrão geométrico, laterais em couro preto e capas brancas com o logo Santa Cruz na frente e instruções de segurança no verso. O painel traseiro é cinza por dentro e vermelho por fora.
+
+Se as capas não aparecerem, selecione **Santa Cruz 41528 - Capas brancas** na oficina. O interior já vem no arquivo da pintura.
+
 ## Galeria
 
 [Frente esquerda](imagens/frente-esquerda.webp) · [Frente direita](imagens/frente-direita.webp) · [Traseira esquerda](imagens/traseira-esquerda.webp) · [Traseira direita](imagens/traseira-direita.webp)
@@ -32,7 +44,7 @@ Pintura testada no ETS2 para o **Scania Touring HD · 13,7 m · 6×2/4** (três 
 **SHA-256** do arquivo `Santa_Cruz_41528_Touring_137_6x2_1.0.scs`
 
 ```text
-b2863c3867c3779c9be5eccd7cc592d0f5ded08be64d66df5c1ea85f6febf443
+c1b2478c59315d01e2c8cab436e24d4335c4e1d30890cba43baf0d219fe9c3d3
 ```
 
 [Verificar a integridade da coleção](../../README.md#integridade) · [Detalhes da pintura](../../adaptacao.md)

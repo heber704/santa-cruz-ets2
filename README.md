@@ -16,7 +16,7 @@ Pinturas da Viação Santa Cruz adaptadas aos ônibus da DLC **Coaches**. Escolh
 2. Ative a pintura no **Gerenciador de Mods** e confirme.
 3. Na oficina, selecione o ônibus na configuração indicada e aplique a pintura.
 
-No [Scania 41527](scania/41527/#acessórios), desative o mod antes de usar outra pintura na cabine de 12,9 m.
+Nos Scania [41527](scania/41527/#acessórios) e [41528](scania/41528/#acessórios), desative o mod correspondente antes de usar outra pintura na mesma cabine.
 
 No MAN 41529, escolha **Painel traseiro → Padrão, pintado** para exibir a arte traseira. [Ver configuração dos acessórios](man/41529/#acessórios).
 
