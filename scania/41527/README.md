@@ -19,7 +19,13 @@ Pintura para o **Scania Touring HD · 12,9 m · 4×2** (dois eixos). Requer a DL
 
 A pintura seleciona a entrada de ar e o para-choque pintados, os retrovisores vermelhos e o emblema traseiro SCANIA. O painel fechado e a tampa vermelha do ar-condicionado usam o encaixe dos avisos de ponto cego. Trocar essa peça remove os dois acabamentos e os avisos originais podem ficar ocultos.
 
-**Atenção** — A cabine externa é compartilhada com outros Touring de 12,9 m. Outras pinturas podem ficar com uma abertura traseira enquanto o mod estiver ativo. Desative-o ao trocar de pintura. O interior permanece original.
+**Atenção** — A cabine externa é compartilhada com outros Touring de 12,9 m. Outras pinturas podem ficar com uma abertura traseira enquanto o mod estiver ativo. Desative-o ao trocar de pintura.
+
+## Interior
+
+As 53 poltronas têm estofamento grafite com padrão geométrico, laterais em couro preto e capas brancas com o logo Santa Cruz na frente e instruções de segurança no verso. O painel traseiro é cinza por dentro e vermelho por fora.
+
+Se as capas não aparecerem, selecione **Santa Cruz 41527 - Capas brancas** na oficina. O interior já vem no arquivo da pintura. Desative o complemento de interior separado se ele estiver instalado.
 
 ## Galeria
 
@@ -38,7 +44,7 @@ A pintura seleciona a entrada de ar e o para-choque pintados, os retrovisores ve
 **SHA-256** de `Santa_Cruz_41527_Touring_129_4x2_1.0.scs`
 
 ```text
-988ddb4b73613d04a9699d7213d70dbb6083048288fa9f795838349db1a8f2dc
+6f2bde165fc7cf05cbc6b0c5cf33d17e1bd31234ff5c4e31144e41a68cb0cec6
 ```
 
 [Verificar a integridade da coleção](../../README.md#integridade) · [Detalhes da pintura](../../adaptacao.md)
