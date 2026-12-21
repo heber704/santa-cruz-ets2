@@ -8,10 +8,10 @@
 
 ## Instalação
 
-Pintura testada no ETS2 para o **MAN Lion’s Coach · 12,1 m · 4×2** (dois eixos). Requer a DLC Coaches.
+Pintura para o **MAN Lion’s Coach · 12,1 m · 4×2** (dois eixos). Requer a DLC Coaches.
 
-1. [Baixe o arquivo de instalação](https://github.com/heber704/santa-cruz-ets2/releases/download/41529-v1.0/Santa_Cruz_41529_MAN_Lions_Coach_121_4x2_1.0.scs) e mantenha a extensão `.scs`.
-2. Mova qualquer cópia anterior do 41529 para fora da pasta de mods. No Windows, copie o arquivo novo para `Documentos\Euro Truck Simulator 2\mod` sem extrair.
+1. Baixe o arquivo `.scs` no link acima. Com o jogo fechado, retire as cópias anteriores do 41529 da pasta de mods.
+2. No Windows, copie o arquivo sem extrair para `Documentos\Euro Truck Simulator 2\mod`.
 3. No Gerenciador de Mods, ative **Santa Cruz 41529 - MAN Lion's Coach 12.1 m 4x2 1.0** e confirme.
 4. Na oficina, selecione a carroceria de 12,1 m e escolha a pintura Santa Cruz 41529.
 
@@ -38,7 +38,7 @@ As duas opções fazem parte do jogo e podem ter custo adicional em euros do jog
 | Cabine | `121h4.man.lions_24.cabin` |
 | Versões declaradas no pacote | ETS2 1.61.x e 1.62.x |
 | Textura | 4096 × 2048 px · DDS BC7 sRGB · 13 níveis |
-| Arquivos | [Arte vetorial](fontes/Santa_Cruz_41529_MAN_Lions_Coach_121_4x2_1.0.svg) · [Pacote no repositório](mod/Santa_Cruz_41529_MAN_Lions_Coach_121_4x2_1.0.scs) |
+| Arquivos | [Matriz SVG](fontes/Santa_Cruz_41529_MAN_Lions_Coach_121_4x2_1.0.svg) · [Pacote no repositório](mod/Santa_Cruz_41529_MAN_Lions_Coach_121_4x2_1.0.scs) |
 
 **SHA-256** do arquivo `Santa_Cruz_41529_MAN_Lions_Coach_121_4x2_1.0.scs`
 

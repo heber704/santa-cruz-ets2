@@ -8,10 +8,10 @@
 
 ## Instalação
 
-Pintura testada no ETS2 para o **Scania Touring HD · 13,7 m · 6×2/4** (três eixos). Requer a DLC Coaches.
+Pintura para o **Scania Touring HD · 13,7 m · 6×2/4** (três eixos). Requer a DLC Coaches.
 
-1. [Baixe o arquivo de instalação](https://github.com/heber704/santa-cruz-ets2/releases/download/41528-v1.0/Santa_Cruz_41528_Touring_137_6x2_1.0.scs) e mantenha a extensão `.scs`.
-2. Mova qualquer cópia anterior do 41528 para fora da pasta de mods. No Windows, copie o arquivo novo para `Documentos\Euro Truck Simulator 2\mod` sem extrair.
+1. Baixe o arquivo `.scs` no link acima. Com o jogo fechado, retire as cópias anteriores do 41528 da pasta de mods.
+2. No Windows, copie o arquivo sem extrair para `Documentos\Euro Truck Simulator 2\mod`.
 3. No Gerenciador de Mods, ative **Santa Cruz 41528 - Touring 13.7 m 6x2/4 1.0** e confirme.
 4. Na oficina, selecione a carroceria de 13,7 m e escolha a pintura Santa Cruz 41528.
 
@@ -39,7 +39,7 @@ Se as capas não aparecerem, selecione **Santa Cruz 41528 - Capas brancas** na o
 | Cabine | `137h6.scania.touring_23.cabin` |
 | Versões declaradas no pacote | ETS2 1.61.x e 1.62.x |
 | Textura | 4096 × 2048 px · DDS BC7 sRGB · 13 níveis |
-| Arquivos | [Arte vetorial](fontes/Santa_Cruz_41528_Touring_137_6x2_1.0.svg) · [Pacote no repositório](mod/Santa_Cruz_41528_Touring_137_6x2_1.0.scs) |
+| Arquivos | [Matriz SVG](fontes/Santa_Cruz_41528_Touring_137_6x2_1.0.svg) · [Pacote no repositório](mod/Santa_Cruz_41528_Touring_137_6x2_1.0.scs) |
 
 **SHA-256** do arquivo `Santa_Cruz_41528_Touring_137_6x2_1.0.scs`
 

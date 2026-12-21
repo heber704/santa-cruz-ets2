@@ -8,6 +8,14 @@ Cada carroceria tem uma matriz com as duas laterais, a frente e a traseira. O 41
 | 41528 | [Touring HD 13,7 m · 6×2/4](scania/41528/fontes/Santa_Cruz_41528_Touring_137_6x2_1.0.svg) | Dois eixos traseiros |
 | 41529 | [Lion’s Coach 12,1 m · 4×2](man/41529/fontes/Santa_Cruz_41529_MAN_Lions_Coach_121_4x2_1.0.svg) | Um eixo traseiro |
 
-O vermelho de fundo tem acabamento vinho. O letreiro é branco (`#FFFFFF`) e a saia usa um degradê de `#A6A9AD` a `#85898E`. A exportação usa DDS BC7 sRGB de 4096 × 2048 px.
+A curva vinho encontra a saia prata sobre o eixo traseiro ou sobre o primeiro dos dois eixos traseiros. O letreiro é branco (`#FFFFFF`) e a saia usa um degradê de `#A6A9AD` a `#85898E`. A exportação usa DDS BC7 sRGB de 4096 × 2048 px.
+
+## Arquivos por modelo
+
+- `fontes/` contém a matriz SVG da carroceria. Ela não inclui os modelos 3D nem todas as texturas do interior.
+- `imagens/` reúne as quatro capturas da oficina e a capa da galeria.
+- `mod/` contém o mesmo arquivo `.scs` oferecido na release.
+
+Nos dois Touring, o painel fechado e a tampa do ar-condicionado usam o encaixe dos avisos de ponto cego. No MAN, o painel pintado é uma opção da oficina. Confira a cabine indicada na ficha de cada modelo antes de adaptar a arte.
 
 [Ver a galeria no jogo](README.md#galeria)

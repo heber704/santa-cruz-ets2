@@ -1,6 +1,5 @@
 """Confere os pacotes Santa Cruz listados em SHA256SUMS. Requer Python 3.9+."""
 import hashlib
-from io import BytesIO
 import re
 import struct
 import sys
@@ -8,6 +7,11 @@ from pathlib import Path
 from zipfile import BadZipFile, ZipFile
 
 ROOT = Path(__file__).resolve().parent
+CABINS = {
+    "41527": "129h4.scania.touring_23.cabin",
+    "41528": "137h6.scania.touring_23.cabin",
+    "41529": "121h4.man.lions_24.cabin",
+}
 
 
 def verify_texture(data):
@@ -30,23 +34,29 @@ def verify_texture(data):
 def verify_package(path, digest):
     if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
         raise ValueError(f"{path.name} diverge do SHA-256 publicado")
-    source = path
-    if path.suffix == ".zip":
-        with ZipFile(path) as bundle:
-            if bundle.testzip():
-                raise ValueError("Erro de CRC no ZIP")
-            bundle.getinfo("gerar.py")
-            source = BytesIO(bundle.read("Base_41527.dat"))
-    with ZipFile(source) as package:
+    prefix = path.parent.parent.name
+    cabin = CABINS[prefix]
+    with ZipFile(path) as package:
         broken = package.testzip()
         if broken:
             raise ValueError(f"Erro de CRC em {broken}")
-        package.getinfo("manifest.sii")
+        manifest = package.read("manifest.sii").decode("utf-8-sig")
+        title = re.search(r'display_name\s*:\s*"([^"]+)"', manifest)
+        if not title or not title[1].startswith(f"Santa Cruz {prefix} "):
+            raise ValueError(f"Prefixo incorreto no manifesto de {path.name}")
+        if not re.search(r'package_version\s*:\s*"1\.0"', manifest):
+            raise ValueError(f"Versão inesperada em {path.name}")
+        versions = re.findall(r'compatible_versions\[\]\s*:\s*"([^"]+)"', manifest)
+        if set(versions) != {"1.61.*", "1.62.*"}:
+            raise ValueError(f"Confira as versões declaradas em {path.name}")
         definitions = [n for n in package.namelist()
                        if n.startswith("def/") and "/paint_job/" in n and n.endswith(".sii")]
         if not definitions:
             raise ValueError("Falta a definição da pintura")
         for name in definitions:
+            cabins = re.findall(rb'suitable_for\[\]\s*:\s*"([^"]+\.cabin)"', package.read(name))
+            if set(cabins) != {cabin.encode()}:
+                raise ValueError(f"Cabine diferente de {cabin} em {name}")
             mask = re.search(rb'paint_job_mask\s*:\s*"/([^"]+)"', package.read(name))
             if not mask:
                 raise ValueError(f"Máscara ausente em {name}")
@@ -57,12 +67,22 @@ def verify_package(path, digest):
 
 def main():
     entries = (ROOT / "SHA256SUMS").read_text(encoding="utf-8").splitlines()
-    if not entries:
-        raise ValueError("Lista de arquivos vazia")
+    listed = {}
     for line in entries:
         digest, filename = line.split(maxsplit=1)
-        verify_package(ROOT / filename, digest)
-        print(f"OK  {filename}  SHA-256, CRC, máscara e textura BC7")
+        path = Path(filename)
+        if path in listed or not re.fullmatch("[0-9a-f]{64}", digest):
+            raise ValueError(f"Entrada inválida ou duplicada em SHA256SUMS — {filename}")
+        listed[path] = digest
+    actual = {p.relative_to(ROOT) for p in ROOT.rglob("*.scs") if p.is_file()}
+    if actual != set(listed):
+        diff = ", ".join(sorted(map(str, actual.symmetric_difference(listed))))
+        raise ValueError(f"Arquivos ausentes ou fora de SHA256SUMS — {diff}")
+    if sorted(p.parent.parent.name for p in listed) != sorted(CABINS):
+        raise ValueError("É necessário um pacote por prefixo da coleção")
+    for path, digest in listed.items():
+        verify_package(ROOT / path, digest)
+        print(f"OK  {path}  SHA-256, CRC, manifesto, cabine, máscara e textura BC7")
 
 
 if __name__ == "__main__":

@@ -10,8 +10,8 @@
 
 Pintura para o **Scania Touring HD · 12,9 m · 4×2** (dois eixos). Requer a DLC Coaches.
 
-1. [Baixe Santa_Cruz_41527_Touring_129_4x2_1.0.scs](https://github.com/heber704/santa-cruz-ets2/releases/download/41527-v1.0/Santa_Cruz_41527_Touring_129_4x2_1.0.scs) e mantenha a extensão `.scs`.
-2. Com o jogo fechado, copie o arquivo para `Documentos\Euro Truck Simulator 2\mod` sem extrair. Mantenha apenas uma cópia do 41527 nessa pasta.
+1. Baixe o arquivo `.scs` no link acima. Com o jogo fechado, retire as cópias anteriores do 41527 da pasta de mods.
+2. No Windows, copie o arquivo sem extrair para `Documentos\Euro Truck Simulator 2\mod`.
 3. No Gerenciador de Mods, ative **Santa Cruz 41527 - Touring 12.9 m 4x2 1.0** e confirme.
 4. Na oficina, selecione o Touring de 12,9 m, escolha a pintura e confira os acessórios antes de confirmar a compra.
 
@@ -39,9 +39,9 @@ Se as capas não aparecerem, selecione **Santa Cruz 41527 - Capas brancas** na o
 | Cabine | `129h4.scania.touring_23.cabin` |
 | Versões declaradas no pacote | ETS2 1.61.x e 1.62.x |
 | Textura | 4096 × 2048 px · DDS BC7 sRGB · 13 níveis |
-| Arquivos | [Matriz SVG](fontes/Santa_Cruz_41527_Touring_129_4x2_1.0.svg) · [Pacote](mod/Santa_Cruz_41527_Touring_129_4x2_1.0.scs) |
+| Arquivos | [Matriz SVG](fontes/Santa_Cruz_41527_Touring_129_4x2_1.0.svg) · [Pacote no repositório](mod/Santa_Cruz_41527_Touring_129_4x2_1.0.scs) |
 
-**SHA-256** de `Santa_Cruz_41527_Touring_129_4x2_1.0.scs`
+**SHA-256** do arquivo `Santa_Cruz_41527_Touring_129_4x2_1.0.scs`
 
 ```text
 6f2bde165fc7cf05cbc6b0c5cf33d17e1bd31234ff5c4e31144e41a68cb0cec6

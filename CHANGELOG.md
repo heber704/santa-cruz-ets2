@@ -10,4 +10,4 @@ Scania Touring HD · 13,7 m · 6×2/4, três eixos. Painel traseiro fechado, ret
 
 ## [41529 · 1.0](https://github.com/heber704/santa-cruz-ets2/releases/tag/41529-v1.0)
 
-MAN Lion’s Coach · 12,1 m · 4×2, dois eixos. Pintura testada no ETS2 e distribuída em pacote independente. [Instalação, acessórios e galeria](man/41529/)
+MAN Lion’s Coach · 12,1 m · 4×2, dois eixos. Painel traseiro e retrovisores com acabamento pintado configurável na oficina. [Instalação, acessórios e galeria](man/41529/)
