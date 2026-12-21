@@ -6,13 +6,13 @@ Pinturas da Viação Santa Cruz adaptadas aos ônibus da DLC **Coaches**. Escolh
 
 | Prefixo | Carroceria | Eixos | Download |
 | --- | --- | --- | --- |
-| [41527](scania/41527/) | Scania Touring HD · 12,9 m · 4×2 | Dois | [1.0 · .scs](https://github.com/heber704/santa-cruz-ets2/releases/download/v1.0/Santa_Cruz_41527_Touring_129_4x2_1.0.scs) |
+| [41527](scania/41527/) | Scania Touring HD · 12,9 m · 4×2 | Dois | [2.0 · ZIP](https://github.com/heber704/santa-cruz-ets2/raw/refs/heads/main/scania/41527/mod/Santa_Cruz_41527_Touring_129_4x2_2.0.zip) |
 | [41528](scania/41528/) | Scania Touring HD · 13,7 m · 6×2/4 | Três | [1.0 · .scs](https://github.com/heber704/santa-cruz-ets2/releases/download/41528-v1.0/Santa_Cruz_41528_Touring_137_6x2_1.0.scs) |
 | [41529](man/41529/) | MAN Lion’s Coach · 12,1 m · 4×2 | Dois | [1.0 · .scs](https://github.com/heber704/santa-cruz-ets2/releases/download/41529-v1.0/Santa_Cruz_41529_MAN_Lions_Coach_121_4x2_1.0.scs) |
 
 ## Instalação
 
-1. Baixe o `.scs` da tabela. Mantenha apenas uma cópia de cada prefixo na pasta `Documentos\Euro Truck Simulator 2\mod`.
+1. **41527** — [Gere o arquivo .scs no seu PC](scania/41527/#instalação) com o ZIP e a DLC Coaches. Para o **41528** e o **41529**, baixe o `.scs` diretamente. Coloque apenas um `.scs` por prefixo em `Documentos\Euro Truck Simulator 2\mod`.
 2. Ative a pintura no **Gerenciador de Mods** e confirme.
 3. Na oficina, selecione o ônibus na configuração indicada e aplique a pintura.
 
@@ -38,7 +38,7 @@ Com o repositório completo e Python 3.9 ou superior, execute na pasta principal
 python validar.py
 ```
 
-O [validador](validar.py) confere o [SHA-256](SHA256SUMS), o CRC, a máscara da pintura e os 13 níveis da textura BC7. O arquivo com nome curto na raiz preserva o link original do 41527. Ele é idêntico ao pacote 4×2 da tabela.
+O [validador](validar.py) confere o [SHA-256](SHA256SUMS), o CRC, a máscara da pintura e os 13 níveis da textura BC7. Para o 41527, a verificação inclui a base dentro do ZIP. A integridade do pacote não garante compatibilidade com a cabine instalada.
 
 [Arte e adaptação](adaptacao.md) · [Lançamentos](CHANGELOG.md) · [Relatar um problema](https://github.com/heber704/santa-cruz-ets2/issues)
 

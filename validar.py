@@ -1,5 +1,6 @@
 """Confere os pacotes Santa Cruz listados em SHA256SUMS. Requer Python 3.9+."""
 import hashlib
+from io import BytesIO
 import re
 import struct
 import sys
@@ -29,7 +30,14 @@ def verify_texture(data):
 def verify_package(path, digest):
     if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
         raise ValueError(f"{path.name} diverge do SHA-256 publicado")
-    with ZipFile(path) as package:
+    source = path
+    if path.suffix == ".zip":
+        with ZipFile(path) as bundle:
+            if bundle.testzip():
+                raise ValueError("Erro de CRC no ZIP")
+            bundle.getinfo("gerar.py")
+            source = BytesIO(bundle.read("Base_41527.dat"))
+    with ZipFile(source) as package:
         broken = package.testzip()
         if broken:
             raise ValueError(f"Erro de CRC em {broken}")

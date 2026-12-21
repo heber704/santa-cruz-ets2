@@ -1,8 +1,8 @@
 # Lançamentos da coleção Santa Cruz
 
-## [41527 · 1.0](https://github.com/heber704/santa-cruz-ets2/releases/tag/v1.0)
+## [41527 · 2.0](scania/41527/)
 
-Scania Touring HD · 12,9 m · 4×2, dois eixos. Pintura testada no ETS2 e distribuída em pacote independente. [Instalação e galeria](scania/41527/)
+Scania Touring HD · 12,9 m · 4×2, dois eixos. Pintura com painel traseiro fechado, entrada de ar e retrovisores pintados. [Download e instalação](scania/41527/#instalação)
 
 ## [41528 · 1.0](https://github.com/heber704/santa-cruz-ets2/releases/tag/41528-v1.0)
 
