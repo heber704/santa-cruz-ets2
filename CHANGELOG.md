@@ -2,7 +2,7 @@
 
 ## [41527 · 1.0](https://github.com/heber704/santa-cruz-ets2/releases/tag/41527-v1.0)
 
-Scania Touring HD · 12,9 m · 4×2, dois eixos. Pintura com painel traseiro fechado, entrada de ar e retrovisores pintados. [Download e instalação](scania/41527/#instalação)
+Scania Touring HD · 12,9 m · 4×2, dois eixos. Pintura com painel traseiro fechado, entrada de ar e retrovisores pintados. Inclui 53 poltronas com capas Santa Cruz e estofamento geométrico. [Download e instalação](scania/41527/#instalação)
 
 ## [41528 · 1.0](https://github.com/heber704/santa-cruz-ets2/releases/tag/41528-v1.0)
 
