@@ -1,6 +1,6 @@
 # Lançamentos da coleção Santa Cruz
 
-## [41527 · 2.0](scania/41527/)
+## [41527 · 1.0](https://github.com/heber704/santa-cruz-ets2/releases/tag/41527-v1.0)
 
 Scania Touring HD · 12,9 m · 4×2, dois eixos. Pintura com painel traseiro fechado, entrada de ar e retrovisores pintados. [Download e instalação](scania/41527/#instalação)
 
