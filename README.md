@@ -8,12 +8,12 @@ Pinturas da Viação Santa Cruz para o **Scania Touring HD** e o **MAN Lion’s 
 
 Confira o comprimento e o número de eixos na oficina antes de baixar. Cada carroceria usa uma cabine diferente.
 
-| Prefixo | Modelo | Comprimento | Eixos | Versão 1.0 |
-| --- | --- | --- | --- | --- |
-| [41527](scania/41527/) | Scania Touring HD | 12,9 m | 2 · 4×2 | [Baixar .scs](https://github.com/heber704/santa-cruz-ets2/releases/download/41527-v1.0/Santa_Cruz_41527_Touring_129_4x2_1.0.scs) |
-| [41528](scania/41528/) | Scania Touring HD | 13,7 m | 3 · 6×2/4 | [Baixar .scs](https://github.com/heber704/santa-cruz-ets2/releases/download/41528-v1.0/Santa_Cruz_41528_Touring_137_6x2_1.0.scs) |
-| [41529](man/41529/) | MAN Lion’s Coach | 12,1 m | 2 · 4×2 | [Baixar .scs](https://github.com/heber704/santa-cruz-ets2/raw/main/man/41529/mod/Santa_Cruz_41529_MAN_Lions_Coach_121_4x2_1.0.scs) |
-| [41530](man/41530/) | MAN Lion’s Coach | 13,9 m | 3 · 6×2/4 | [Baixar .scs](https://github.com/heber704/santa-cruz-ets2/raw/main/man/41530/mod/Santa_Cruz_41530_MAN_Lions_Coach_139_6x2_1.0.scs) |
+| Prefixo | Ônibus | Versão 1.0 |
+| --- | --- | --- |
+| [41527](scania/41527/README.md) | Scania Touring HD · 12,9 m · 4×2 (2 eixos) | [Baixar](https://github.com/heber704/santa-cruz-ets2/releases/download/41527-v1.0/Santa_Cruz_41527_Touring_129_4x2_1.0.scs) |
+| [41528](scania/41528/README.md) | Scania Touring HD · 13,7 m · 6×2/4 (3 eixos) | [Baixar](https://github.com/heber704/santa-cruz-ets2/releases/download/41528-v1.0/Santa_Cruz_41528_Touring_137_6x2_1.0.scs) |
+| [41529](man/41529/README.md) | MAN Lion’s Coach · 12,1 m · 4×2 (2 eixos) | [Baixar](https://github.com/heber704/santa-cruz-ets2/raw/main/man/41529/mod/Santa_Cruz_41529_MAN_Lions_Coach_121_4x2_1.0.scs) |
+| [41530](man/41530/README.md) | MAN Lion’s Coach · 13,9 m · 6×2/4 (3 eixos) | [Baixar](https://github.com/heber704/santa-cruz-ets2/raw/main/man/41530/mod/Santa_Cruz_41530_MAN_Lions_Coach_139_6x2_1.0.scs) |
 
 **Compatibilidade declarada nos quatro pacotes** · ETS2 1.61.x e 1.62.x. Use o arquivo `.scs` da tabela. O ZIP do código-fonte contém a coleção inteira.
 
@@ -26,14 +26,14 @@ Confira o comprimento e o número de eixos na oficina antes de baixar. Cada carr
 
 ### Scania Touring HD
 
-O [41527](scania/41527/#interior) tem 53 poltronas e o [41528](scania/41528/#interior) tem 57. Os dois incluem capas brancas, estofamento geométrico e painel traseiro vermelho por fora e cinza por dentro. O painel e a tampa do ar-condicionado usam o encaixe dos avisos de ponto cego.
+O [41527](scania/41527/README.md#interior) tem 53 poltronas e o [41528](scania/41528/README.md#interior) tem 57. Os dois incluem capas brancas, estofamento geométrico e painel traseiro vermelho por fora e cinza por dentro. O painel e a tampa do ar-condicionado usam o encaixe dos avisos de ponto cego.
 
 > [!IMPORTANT]
 > Desative o mod do Scania antes de usar outra pintura na mesma cabine. A alteração da cabine compartilhada pode deixar uma abertura na traseira.
 
 ### MAN Lion’s Coach
 
-O [41529](man/41529/#interior) tem 48 poltronas e o [41530](man/41530/#interior) tem 56. Os dois trazem poltronas pretas com capas brancas, cortina preta e traseira fechada, vermelha por fora e preta por dentro. Os acessórios entram selecionados com a pintura, e as capas continuam no lugar se você trocar as poltronas ou as cortinas.
+O [41529](man/41529/README.md#interior) tem 48 poltronas e o [41530](man/41530/README.md#interior) tem 56. Os dois trazem poltronas pretas com capas brancas, cortina preta e traseira fechada, vermelha por fora e preta por dentro. Os acessórios entram selecionados com a pintura, e as capas continuam no lugar se você trocar as poltronas ou as cortinas.
 
 > [!NOTE]
 > O pacote 1.0 do 41529 foi refeito em 21/12/2026. Quem baixou antes de 22/12/2026 deve baixar de novo.
@@ -42,13 +42,13 @@ O [41529](man/41529/#interior) tem 48 poltronas e o [41530](man/41530/#interior)
 
 Abra uma das imagens para ver as quatro fotos, a ficha técnica e a matriz SVG do ônibus.
 
-[![Scania Touring HD · 12,9 m · 4×2 · Santa Cruz 41527](scania/41527/imagens/santa-cruz-41527.webp)](scania/41527/)
+[![Scania Touring HD · 12,9 m · 4×2 · Santa Cruz 41527](scania/41527/imagens/santa-cruz-41527.webp)](scania/41527/README.md)
 
-[![Scania Touring HD · 13,7 m · 6×2/4 · Santa Cruz 41528](scania/41528/imagens/santa-cruz-41528.webp)](scania/41528/)
+[![Scania Touring HD · 13,7 m · 6×2/4 · Santa Cruz 41528](scania/41528/imagens/santa-cruz-41528.webp)](scania/41528/README.md)
 
-[![MAN Lion’s Coach · 12,1 m · 4×2 · Santa Cruz 41529](man/41529/imagens/santa-cruz-41529.webp)](man/41529/)
+[![MAN Lion’s Coach · 12,1 m · 4×2 · Santa Cruz 41529](man/41529/imagens/santa-cruz-41529.webp)](man/41529/README.md)
 
-[![MAN Lion’s Coach · 13,9 m · 6×2/4 · Santa Cruz 41530](man/41530/imagens/santa-cruz-41530.webp)](man/41530/)
+[![MAN Lion’s Coach · 13,9 m · 6×2/4 · Santa Cruz 41530](man/41530/imagens/santa-cruz-41530.webp)](man/41530/README.md)
 
 ## Integridade
 
