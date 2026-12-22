@@ -1,6 +1,6 @@
 # Arte da pintura
 
-Cada carroceria tem uma matriz com as duas laterais, a frente e a traseira. O 41527 e o 41528 usam o letreiro da Santa Cruz incorporado ao SVG e uma textura própria para o painel traseiro. Os textos auxiliares usam DejaVu Sans.
+Cada carroceria tem uma matriz com as duas laterais, a frente e a traseira. Os três usam o letreiro da Santa Cruz incorporado ao SVG. O 41527 e o 41528 têm uma textura própria para o painel traseiro. No 41529, a arte da traseira faz parte da textura principal. Os textos auxiliares usam DejaVu Sans.
 
 | Prefixo | Matriz | Encaixe da faixa prata |
 | --- | --- | --- |
@@ -16,6 +16,6 @@ A curva vinho encontra a saia prata sobre o eixo traseiro ou sobre o primeiro do
 - `imagens/` reúne as quatro capturas da oficina e a capa da galeria.
 - `mod/` contém o mesmo arquivo `.scs` oferecido na release.
 
-Nos dois Touring, o painel fechado e a tampa do ar-condicionado usam o encaixe dos avisos de ponto cego. No MAN, o painel pintado é uma opção da oficina. Confira a cabine indicada na ficha de cada modelo antes de adaptar a arte.
+Nos dois Touring, o painel fechado e a tampa do ar-condicionado usam o encaixe dos avisos de ponto cego. No MAN, a peça que cobre a frente superior, o teto e a traseira usa o mesmo encaixe, sem alterar a cabine do jogo. Confira a cabine indicada na ficha de cada modelo antes de adaptar a arte.
 
 [Ver a galeria no jogo](README.md#galeria)

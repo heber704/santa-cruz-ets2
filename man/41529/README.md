@@ -15,16 +15,22 @@ Pintura para o **MAN Lion’s Coach · 12,1 m · 4×2** (dois eixos). Requer a D
 3. No Gerenciador de Mods, ative **Santa Cruz 41529 - MAN Lion's Coach 12.1 m 4x2 1.0** e confirme.
 4. Na oficina, selecione a carroceria de 12,1 m e escolha a pintura Santa Cruz 41529.
 
+> [!IMPORTANT]
+> O pacote 1.0 foi refeito em 21/12/2026. Se você baixou o arquivo antes dessa data, baixe de novo e substitua a cópia antiga. O nome e o número da versão são os mesmos.
+
 ## Acessórios
 
-Na oficina, abra **Acessórios** para reproduzir a configuração das fotos.
+A pintura já seleciona os retrovisores e o painel traseiro pintados, a grade frontal vermelha, as poltronas e as cortinas. Não é preciso escolher nada na oficina.
 
-| Acessório | Opção | Efeito |
-| --- | --- | --- |
-| Painel traseiro | Padrão, pintado | Exibe o logotipo, o prefixo 41529 e os adesivos traseiros. A opção preta mantém o painel preto. |
-| Retrovisores | Padrão, pintado | Deixa as capas vermelhas. É opcional e pode ser substituído pelo acabamento em plástico preto. |
+A frente superior, o teto, a tampa do ar-condicionado e a traseira ficam vermelhos por meio de uma peça que usa o encaixe dos avisos de ponto cego. Trocar essa peça na oficina devolve o acabamento preto e o vidro traseiro originais.
 
-As duas opções fazem parte do jogo e podem ter custo adicional em euros do jogo. Confira o total no configurador antes de confirmar.
+A cabine do jogo não é alterada. As peças personalizadas ficam no próprio arquivo da pintura.
+
+## Interior
+
+As 48 poltronas de passageiros têm estofamento em tecido e capas brancas com o logo Santa Cruz na frente e instruções de segurança no verso. As cortinas são cinza-escuras. O piso, o teto, os bagageiros e a iluminação são os originais do jogo. O fechamento da traseira é preto por dentro.
+
+Se algo não aparecer, selecione na oficina **Santa Cruz 41529 - Bancos**, **Santa Cruz 41529 - Cortinas**, **Santa Cruz 41529 - Teto e traseira** e **Santa Cruz 41529 - Grade vermelha**.
 
 ## Galeria
 
@@ -43,7 +49,7 @@ As duas opções fazem parte do jogo e podem ter custo adicional em euros do jog
 **SHA-256** do arquivo `Santa_Cruz_41529_MAN_Lions_Coach_121_4x2_1.0.scs`
 
 ```text
-431b992e89f6eaef7a4f13379f1032e97ea6cb169f0f8f6d42b0ff3a100aa598
+6560856736d2213574fcff591180fa1a4b8a58d7d5a060f9387a05b6f9a882bd
 ```
 
 [Verificar a integridade da coleção](../../README.md#integridade) · [Detalhes da pintura](../../adaptacao.md)

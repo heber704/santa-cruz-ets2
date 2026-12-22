@@ -32,7 +32,10 @@ O [41527](scania/41527/#interior) tem 53 poltronas e o [41528](scania/41528/#int
 
 ### MAN Lion’s Coach
 
-No [41529](man/41529/#acessórios), escolha **Padrão, pintado** no painel traseiro para exibir a arte completa. Selecione a mesma opção nos retrovisores para deixá-los vermelhos. O jogo pode cobrar por esses acessórios.
+O [41529](man/41529/#interior) tem 48 poltronas com capas brancas, cortinas cinza-escuras e traseira fechada, vermelha por fora e preta por dentro. Os acessórios entram selecionados com a pintura.
+
+> [!NOTE]
+> O pacote 1.0 do 41529 foi refeito em 21/12/2026. Quem baixou antes dessa data deve baixar de novo.
 
 ## Galeria
 

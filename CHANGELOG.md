@@ -10,4 +10,6 @@ Scania Touring HD · 13,7 m · 6×2/4, três eixos. Painel traseiro fechado, ret
 
 ## [41529 · 1.0](https://github.com/heber704/santa-cruz-ets2/releases/tag/41529-v1.0)
 
-MAN Lion’s Coach · 12,1 m · 4×2, dois eixos. Painel traseiro e retrovisores com acabamento pintado configurável na oficina. [Instalação, acessórios e galeria](man/41529/)
+MAN Lion’s Coach · 12,1 m · 4×2, dois eixos. Frente superior, teto, grade e traseira vermelhos, letreiro da marca, retrovisores pintados e 48 poltronas com capas Santa Cruz. Os acessórios entram selecionados com a pintura.
+
+**Pacote refeito em 21/12/2026** com o mesmo número de versão. O encontro do vermelho, do vinho e do prata foi redesenhado a partir de fotos reais. Quem baixou antes dessa data deve baixar de novo. [Instalação, acessórios e galeria](man/41529/)
