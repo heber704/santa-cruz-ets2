@@ -4,7 +4,7 @@
 
 ![MAN Lion’s Coach · 13,9 m · 6×2/4 com a pintura Santa Cruz 41530 na oficina do ETS2, em quatro ângulos](imagens/santa-cruz-41530.webp)
 
-### [Baixar o mod 1.0 (.scs)](https://github.com/heber704/santa-cruz-ets2/raw/main/man/41530/mod/Santa_Cruz_41530_MAN_Lions_Coach_139_6x2_1.0.scs) · [Ver lançamentos](https://github.com/heber704/santa-cruz-ets2/releases)
+### [Baixar o mod 1.0 (.scs)](https://github.com/heber704/santa-cruz-ets2/releases/download/41530-v1.0/Santa_Cruz_41530_MAN_Lions_Coach_139_6x2_1.0.scs) · [Ver lançamento](https://github.com/heber704/santa-cruz-ets2/releases/tag/41530-v1.0)
 
 ## Instalação
 

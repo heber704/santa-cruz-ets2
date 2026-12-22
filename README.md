@@ -12,8 +12,8 @@ Confira o comprimento e o número de eixos na oficina antes de baixar. Cada carr
 | --- | --- | --- |
 | [41527](scania/41527/README.md) | Scania Touring HD · 12,9 m · 4×2 (2 eixos) | [Baixar](https://github.com/heber704/santa-cruz-ets2/releases/download/41527-v1.0/Santa_Cruz_41527_Touring_129_4x2_1.0.scs) |
 | [41528](scania/41528/README.md) | Scania Touring HD · 13,7 m · 6×2/4 (3 eixos) | [Baixar](https://github.com/heber704/santa-cruz-ets2/releases/download/41528-v1.0/Santa_Cruz_41528_Touring_137_6x2_1.0.scs) |
-| [41529](man/41529/README.md) | MAN Lion’s Coach · 12,1 m · 4×2 (2 eixos) | [Baixar](https://github.com/heber704/santa-cruz-ets2/raw/main/man/41529/mod/Santa_Cruz_41529_MAN_Lions_Coach_121_4x2_1.0.scs) |
-| [41530](man/41530/README.md) | MAN Lion’s Coach · 13,9 m · 6×2/4 (3 eixos) | [Baixar](https://github.com/heber704/santa-cruz-ets2/raw/main/man/41530/mod/Santa_Cruz_41530_MAN_Lions_Coach_139_6x2_1.0.scs) |
+| [41529](man/41529/README.md) | MAN Lion’s Coach · 12,1 m · 4×2 (2 eixos) | [Baixar](https://github.com/heber704/santa-cruz-ets2/releases/download/41529-v1.0/Santa_Cruz_41529_MAN_Lions_Coach_121_4x2_1.0.scs) |
+| [41530](man/41530/README.md) | MAN Lion’s Coach · 13,9 m · 6×2/4 (3 eixos) | [Baixar](https://github.com/heber704/santa-cruz-ets2/releases/download/41530-v1.0/Santa_Cruz_41530_MAN_Lions_Coach_139_6x2_1.0.scs) |
 
 **Compatibilidade declarada nos quatro pacotes** · ETS2 1.61.x e 1.62.x. Use o arquivo `.scs` da tabela. O ZIP do código-fonte contém a coleção inteira.
 
