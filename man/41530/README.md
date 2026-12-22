@@ -2,7 +2,7 @@
 
 # Santa Cruz 41530
 
-![MAN Lion’s Coach · 13,9 m · 6×2/4 com a pintura Santa Cruz 41530 na oficina do ETS2, em quatro ângulos](imagens/santa-cruz-41530.webp)
+![MAN Lion’s Coach · 13,9 m · 6×2/4 com a pintura Santa Cruz 41530 na oficina do ETS2, em quatro ângulos](https://raw.githubusercontent.com/heber704/santa-cruz-ets2/main/man/41530/imagens/santa-cruz-41530.jpg)
 
 ### [Baixar o mod 1.0 (.scs)](https://github.com/heber704/santa-cruz-ets2/releases/download/41530-v1.0/Santa_Cruz_41530_MAN_Lions_Coach_139_6x2_1.0.scs) · [Ver lançamento](https://github.com/heber704/santa-cruz-ets2/releases/tag/41530-v1.0)
 
@@ -33,7 +33,13 @@ Se algo não aparecer, selecione a pintura de novo ou escolha na oficina **Santa
 
 ## Galeria
 
-[Frente esquerda](imagens/frente-esquerda.webp) · [Frente direita](imagens/frente-direita.webp) · [Traseira esquerda](imagens/traseira-esquerda.webp) · [Traseira direita](imagens/traseira-direita.webp)
+![Frente esquerda do Santa Cruz 41530](https://raw.githubusercontent.com/heber704/santa-cruz-ets2/main/man/41530/imagens/frente-esquerda.jpg)
+
+![Frente direita do Santa Cruz 41530](https://raw.githubusercontent.com/heber704/santa-cruz-ets2/main/man/41530/imagens/frente-direita.jpg)
+
+![Traseira esquerda do Santa Cruz 41530](https://raw.githubusercontent.com/heber704/santa-cruz-ets2/main/man/41530/imagens/traseira-esquerda.jpg)
+
+![Traseira direita do Santa Cruz 41530](https://raw.githubusercontent.com/heber704/santa-cruz-ets2/main/man/41530/imagens/traseira-direita.jpg)
 
 ## Ficha técnica
 

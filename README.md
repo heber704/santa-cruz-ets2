@@ -39,13 +39,13 @@ O [41529](man/41529/README.md#interior) tem 48 poltronas e o [41530](man/41530/R
 
 Abra uma das imagens para ver as quatro fotos, a ficha técnica e a matriz SVG do ônibus.
 
-[![Scania Touring HD · 12,9 m · 4×2 · Santa Cruz 41527](scania/41527/imagens/santa-cruz-41527.webp)](scania/41527/README.md)
+[![Scania Touring HD · 12,9 m · 4×2 · Santa Cruz 41527](https://raw.githubusercontent.com/heber704/santa-cruz-ets2/main/scania/41527/imagens/santa-cruz-41527.jpg)](scania/41527/README.md)
 
-[![Scania Touring HD · 13,7 m · 6×2/4 · Santa Cruz 41528](scania/41528/imagens/santa-cruz-41528.webp)](scania/41528/README.md)
+[![Scania Touring HD · 13,7 m · 6×2/4 · Santa Cruz 41528](https://raw.githubusercontent.com/heber704/santa-cruz-ets2/main/scania/41528/imagens/santa-cruz-41528.jpg)](scania/41528/README.md)
 
-[![MAN Lion’s Coach · 12,1 m · 4×2 · Santa Cruz 41529](man/41529/imagens/santa-cruz-41529.webp)](man/41529/README.md)
+[![MAN Lion’s Coach · 12,1 m · 4×2 · Santa Cruz 41529](https://raw.githubusercontent.com/heber704/santa-cruz-ets2/main/man/41529/imagens/santa-cruz-41529.jpg)](man/41529/README.md)
 
-[![MAN Lion’s Coach · 13,9 m · 6×2/4 · Santa Cruz 41530](man/41530/imagens/santa-cruz-41530.webp)](man/41530/README.md)
+[![MAN Lion’s Coach · 13,9 m · 6×2/4 · Santa Cruz 41530](https://raw.githubusercontent.com/heber704/santa-cruz-ets2/main/man/41530/imagens/santa-cruz-41530.jpg)](man/41530/README.md)
 
 ## Integridade
 
