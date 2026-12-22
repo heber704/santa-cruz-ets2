@@ -1,0 +1,41 @@
+# Anexa na release <prefixo>-v<versão> o mesmo .scs que está no repositório.
+# Só roda quando alguém com acesso de escrita aciona. Não roda sozinho.
+name: Publicar pacote na release
+on:
+  workflow_dispatch:
+    inputs:
+      prefixo:
+        description: Prefixo do ônibus, por exemplo 41529
+        required: true
+      versao:
+        description: Versão da release
+        required: true
+        default: "1.0"
+permissions:
+  contents: write
+concurrency: publicar-release
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      PREFIXO: ${{ inputs.prefixo }}
+      VERSAO: ${{ inputs.versao }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conferir os pacotes
+        run: python3 validar.py
+      - name: Anexar e conferir
+        run: |
+          set -euo pipefail
+          [[ "$PREFIXO" =~ ^[0-9]{5}$ && "$VERSAO" =~ ^[0-9]+\.[0-9]+$ ]] || { echo "Prefixo ou versão inválidos"; exit 1; }
+          mapfile -t A < <(find . -path "./*/$PREFIXO/mod/*_$VERSAO.scs" -type f)
+          [[ ${#A[@]} -eq 1 ]] || { echo "Esperado um único .scs, encontrados ${#A[@]}"; exit 1; }
+          TAG="$PREFIXO-v$VERSAO"; NOME=$(basename "${A[0]}")
+          gh release view "$TAG" > /dev/null
+          gh release upload "$TAG" "${A[0]}" --clobber
+          mkdir baixado && gh release download "$TAG" --pattern "$NOME" --dir baixado
+          cmp "${A[0]}" "baixado/$NOME"
+          echo "Release $TAG com o mesmo arquivo do repositório:" && sha256sum "baixado/$NOME"
