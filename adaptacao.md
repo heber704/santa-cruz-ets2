@@ -1,12 +1,13 @@
 # Arte da pintura
 
-Cada carroceria tem uma matriz com as duas laterais, a frente e a traseira. Os três usam o letreiro da Santa Cruz incorporado ao SVG. O 41527 e o 41528 têm uma textura própria para o painel traseiro. No 41529, a arte da traseira faz parte da textura principal. Os textos auxiliares usam DejaVu Sans.
+Cada carroceria tem uma matriz com as duas laterais, a frente e a traseira. Os quatro usam o letreiro da Santa Cruz incorporado ao SVG. O 41527 e o 41528 têm uma textura própria para o painel traseiro. No 41529 e no 41530, a arte da traseira faz parte da textura principal. Os textos auxiliares usam DejaVu Sans.
 
 | Prefixo | Matriz | Encaixe da faixa prata |
 | --- | --- | --- |
 | 41527 | [Touring HD 12,9 m · 4×2](scania/41527/fontes/Santa_Cruz_41527_Touring_129_4x2_1.0.svg) | Um eixo traseiro |
 | 41528 | [Touring HD 13,7 m · 6×2/4](scania/41528/fontes/Santa_Cruz_41528_Touring_137_6x2_1.0.svg) | Dois eixos traseiros |
 | 41529 | [Lion’s Coach 12,1 m · 4×2](man/41529/fontes/Santa_Cruz_41529_MAN_Lions_Coach_121_4x2_1.0.svg) | Um eixo traseiro |
+| 41530 | [Lion’s Coach 13,9 m · 6×2/4](man/41530/fontes/Santa_Cruz_41530_MAN_Lions_Coach_139_6x2_1.0.svg) | Dois eixos traseiros |
 
 A curva vinho encontra a saia prata sobre o eixo traseiro ou sobre o primeiro dos dois eixos traseiros. O letreiro é branco (`#FFFFFF`) e a saia usa um degradê de `#A6A9AD` a `#85898E`. A exportação usa DDS BC7 sRGB de 4096 × 2048 px.
 
@@ -14,8 +15,8 @@ A curva vinho encontra a saia prata sobre o eixo traseiro ou sobre o primeiro do
 
 - `fontes/` contém a matriz SVG da carroceria. Ela não inclui os modelos 3D nem todas as texturas do interior.
 - `imagens/` reúne as quatro capturas da oficina e a capa da galeria.
-- `mod/` contém o mesmo arquivo `.scs` oferecido na release.
+- `mod/` contém o arquivo `.scs` publicado.
 
-Nos dois Touring, o painel fechado e a tampa do ar-condicionado usam o encaixe dos avisos de ponto cego. No MAN, a peça que cobre a frente superior, o teto e a traseira usa o mesmo encaixe, sem alterar a cabine do jogo. Confira a cabine indicada na ficha de cada modelo antes de adaptar a arte.
+Nos dois Touring, o painel fechado e a tampa do ar-condicionado usam o encaixe dos avisos de ponto cego. Nos dois MAN, a peça que cobre a frente superior, o teto e a traseira usa o mesmo encaixe, sem alterar a cabine do jogo. Confira a cabine indicada na ficha de cada modelo antes de adaptar a arte.
 
 [Ver a galeria no jogo](README.md#galeria)

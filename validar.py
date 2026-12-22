@@ -11,6 +11,7 @@ CABINS = {
     "41527": "129h4.scania.touring_23.cabin",
     "41528": "137h6.scania.touring_23.cabin",
     "41529": "121h4.man.lions_24.cabin",
+    "41530": "139h6.man.lions_24.cabin",
 }
 
 
