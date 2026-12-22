@@ -15,17 +15,24 @@ Pintura para o **Scania Touring HD · 13,7 m · 6×2/4** (três eixos). Requer a
 3. No Gerenciador de Mods, ative **Santa Cruz 41528 - Touring 13.7 m 6x2/4 1.0** e confirme.
 4. Na oficina, selecione a carroceria de 13,7 m e escolha a pintura Santa Cruz 41528.
 
+> [!IMPORTANT]
+> O pacote 1.0 foi refeito em 22/12/2026. Se você baixou o arquivo antes de 22/12/2026, baixe de novo e substitua a cópia antiga. O nome e o número da versão são os mesmos.
+
 ## Acessórios
 
-A pintura seleciona a entrada de ar e o para-choque pintados, os retrovisores vermelhos e o emblema traseiro SCANIA. O painel fechado e a tampa vermelha do ar-condicionado usam o encaixe dos avisos de ponto cego. Trocar essa peça remove os dois acabamentos e os avisos originais podem ficar ocultos.
+A pintura já seleciona os retrovisores, o para-choque e a entrada de ar pintados, o emblema traseiro SCANIA original, a traseira fechada, o banco de couro preto, a cortina preta e o espelho interno com as capas. Não é preciso escolher nada na oficina.
 
-**Atenção** — A cabine externa é compartilhada com outros Touring de 13,7 m. Outras pinturas podem ficar com uma abertura traseira enquanto o mod estiver ativo. Desative-o ao trocar de pintura.
+A traseira fica fechada sobre o vidro original por uma peça que usa o encaixe dos avisos de ponto cego. Trocar essa peça na oficina devolve o vidro traseiro.
+
+A cabine do jogo não é alterada. As peças personalizadas ficam no próprio arquivo da pintura.
 
 ## Interior
 
-As 57 poltronas têm estofamento grafite com padrão geométrico, laterais em couro preto e capas brancas com o logo Santa Cruz na frente e instruções de segurança no verso. O painel traseiro é cinza por dentro e vermelho por fora.
+As 57 poltronas de passageiros usam o couro preto original do jogo, com apoios de mão, e capas brancas que trazem o logo Santa Cruz na frente e instruções de segurança no verso. A cortina é a preta original do jogo. O fechamento da traseira é preto por dentro.
 
-Se as capas não aparecerem, selecione **Santa Cruz 41528 - Capas brancas** na oficina. O interior já vem no arquivo da pintura.
+As capas ficam presas ao espelho interno. Você pode trocar as poltronas e as cortinas sem perder as capas.
+
+Se algo não aparecer, selecione a pintura de novo ou escolha na oficina **Santa Cruz 41528 - Banco de couro preto**, **Santa Cruz 41528 - Cortina preta**, **Santa Cruz 41528 - Espelho interno e capas** e **Santa Cruz 41528 - Teto e traseira**.
 
 ## Galeria
 
@@ -44,7 +51,7 @@ Se as capas não aparecerem, selecione **Santa Cruz 41528 - Capas brancas** na o
 **SHA-256** do arquivo `Santa_Cruz_41528_Touring_137_6x2_1.0.scs`
 
 ```text
-c1b2478c59315d01e2c8cab436e24d4335c4e1d30890cba43baf0d219fe9c3d3
+9e6566c36cc611b273f368feb7d75f78aa9733ce98a22dc737af5fef91a037be
 ```
 
 [Verificar a integridade da coleção](../../README.md#integridade) · [Detalhes da pintura](../../adaptacao.md)

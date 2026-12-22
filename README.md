@@ -26,17 +26,14 @@ Confira o comprimento e o número de eixos na oficina antes de baixar. Cada carr
 
 ### Scania Touring HD
 
-O [41527](scania/41527/README.md#interior) tem 53 poltronas e o [41528](scania/41528/README.md#interior) tem 57. Os dois incluem capas brancas, estofamento geométrico e painel traseiro vermelho por fora e cinza por dentro. O painel e a tampa do ar-condicionado usam o encaixe dos avisos de ponto cego.
-
-> [!IMPORTANT]
-> Desative o mod do Scania antes de usar outra pintura na mesma cabine. A alteração da cabine compartilhada pode deixar uma abertura na traseira.
+O [41527](scania/41527/README.md#interior) tem 53 poltronas e o [41528](scania/41528/README.md#interior) tem 57. Os dois trazem poltronas de couro preto com capas brancas, cortina preta e traseira fechada, vermelha por fora e preta por dentro. Os acessórios entram selecionados com a pintura, as capas continuam no lugar se você trocar as poltronas ou as cortinas e a cabine do jogo não é alterada.
 
 ### MAN Lion’s Coach
 
 O [41529](man/41529/README.md#interior) tem 48 poltronas e o [41530](man/41530/README.md#interior) tem 56. Os dois trazem poltronas pretas com capas brancas, cortina preta e traseira fechada, vermelha por fora e preta por dentro. Os acessórios entram selecionados com a pintura, e as capas continuam no lugar se você trocar as poltronas ou as cortinas.
 
 > [!NOTE]
-> O pacote 1.0 do 41529 foi refeito em 21/12/2026. Quem baixou antes de 22/12/2026 deve baixar de novo.
+> Os pacotes 1.0 do 41527, do 41528 e do 41529 foram refeitos. Quem baixou qualquer um deles antes de 22/12/2026 deve baixar de novo.
 
 ## Galeria
 
