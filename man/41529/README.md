@@ -16,15 +16,15 @@ Pintura para o **MAN Lion’s Coach · 12,1 m · 4×2** (dois eixos). Requer a D
 4. Na oficina, selecione a carroceria de 12,1 m e escolha a pintura Santa Cruz 41529.
 
 > [!IMPORTANT]
-> O pacote 1.0 foi refeito em 21/12/2026. Se você baixou o arquivo antes de 22/12/2026, baixe de novo e substitua a cópia antiga. O nome e o número da versão são os mesmos.
+> O pacote 1.0 foi refeito em 23/12/2026. Se você baixou antes dessa data, baixe de novo e substitua a cópia antiga. O nome e o número da versão são os mesmos.
 
 ## Acessórios
 
-A pintura já seleciona os retrovisores e o painel traseiro pintados, a grade frontal vermelha, as poltronas, as cortinas e o espelho interno com as capas. Não é preciso escolher nada na oficina.
+A pintura já seleciona os retrovisores inteiros em vermelho, o painel traseiro pintado, a grade frontal vermelha, as poltronas, as cortinas e o espelho interno com as capas. Não é preciso escolher nada na oficina.
 
-A frente superior, o teto, a tampa do ar-condicionado e a traseira ficam vermelhos por meio de uma peça que usa o encaixe dos avisos de ponto cego. Trocar essa peça na oficina devolve o acabamento preto e o vidro traseiro originais.
+A frente superior, o teto, a carenagem do ar-condicionado e a traseira ficam vermelhos por meio de uma peça que usa o encaixe dos avisos de ponto cego. As saídas do ar-condicionado continuam pretas. A mesma peça pinta grades, frestas e acabamentos pretos da lataria. Trocar essa peça na oficina devolve o acabamento preto e o vidro traseiro originais.
 
-A cabine do jogo não é alterada. As peças personalizadas ficam no próprio arquivo da pintura.
+O modelo principal da cabine não é alterado. O arquivo traz um modelo próprio de portas, com as maçanetas e as peças pretas pintadas. Ele substitui o modelo de portas do Lion’s Coach de 12,1 m enquanto o mod estiver ativo, também em outras pinturas.
 
 ## Interior
 
@@ -32,7 +32,7 @@ As 48 poltronas de passageiros são pretas, com capas brancas que trazem o logo 
 
 As capas ficam presas ao espelho interno. Você pode trocar as poltronas e as cortinas por qualquer opção do jogo sem perder as capas.
 
-Se algo não aparecer, selecione a pintura de novo ou escolha na oficina **Santa Cruz 41529 - Bancos pretos**, **Santa Cruz 41529 - Cortina preta**, **Santa Cruz 41529 - Espelho interno e capas**, **Santa Cruz 41529 - Teto e traseira** e **Santa Cruz 41529 - Grade vermelha**.
+Se algo não aparecer, selecione a pintura de novo ou escolha na oficina **Santa Cruz 41529 - Bancos pretos**, **Santa Cruz 41529 - Cortina preta**, **Santa Cruz 41529 - Espelho interno e capas**, **Santa Cruz 41529 - Retrovisores vermelhos**, **Santa Cruz 41529 - Teto e traseira** e **Santa Cruz 41529 - Grade vermelha**.
 
 ## Galeria
 
@@ -57,7 +57,7 @@ Se algo não aparecer, selecione a pintura de novo ou escolha na oficina **Santa
 **SHA-256** do arquivo `Santa_Cruz_41529_MAN_Lions_Coach_121_4x2_1.0.scs`
 
 ```text
-89a77e991f5f494b5cb1a207409f7b4ecc687a4ac0568e3eec7ce53762d6bbf0
+09e1d55098162ad05efcfdba8b62ddb02f833b2539e23604d1cf8886222639ef
 ```
 
 [Verificar a integridade da coleção](../../README.md#integridade) · [Detalhes da pintura](../../adaptacao.md)

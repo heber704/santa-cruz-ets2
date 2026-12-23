@@ -1,6 +1,6 @@
 # Santa Cruz | Euro Truck Simulator 2
 
-Pinturas da Viação Santa Cruz para o **Scania Touring HD** e o **MAN Lion’s Coach**. A coleção requer a DLC **Coaches**. Cada arquivo inclui uma pintura para a carroceria indicada.
+Pinturas da Viação Santa Cruz para o **Scania Touring HD**, o **MAN Lion’s Coach** e o **Volvo 9700 DD**. A coleção requer a DLC **Coaches**. Cada arquivo inclui uma pintura para a carroceria indicada.
 
 [Downloads](#downloads) · [Instalação](#instalação) · [Galeria](#galeria) · [Suporte](#suporte)
 
@@ -14,8 +14,9 @@ Confira o comprimento e o número de eixos na oficina antes de baixar. Cada carr
 | [41528](scania/41528/README.md) | Scania Touring HD · 13,7 m · 6×2/4 (3 eixos) | [Baixar](https://github.com/heber704/santa-cruz-ets2/releases/download/41528-v1.0/Santa_Cruz_41528_Touring_137_6x2_1.0.scs) |
 | [41529](man/41529/README.md) | MAN Lion’s Coach · 12,1 m · 4×2 (2 eixos) | [Baixar](https://github.com/heber704/santa-cruz-ets2/releases/download/41529-v1.0/Santa_Cruz_41529_MAN_Lions_Coach_121_4x2_1.0.scs) |
 | [41530](man/41530/README.md) | MAN Lion’s Coach · 13,9 m · 6×2/4 (3 eixos) | [Baixar](https://github.com/heber704/santa-cruz-ets2/releases/download/41530-v1.0/Santa_Cruz_41530_MAN_Lions_Coach_139_6x2_1.0.scs) |
+| [41531](volvo/41531/README.md) | Volvo 9700 DD · 14,4 m · 6×2/4 (dois andares, 3 eixos) | [Baixar](https://github.com/heber704/santa-cruz-ets2/releases/download/41531-v1.0/Santa_Cruz_41531_Volvo_9700_DD_144_6x2_1.0.scs) |
 
-**Compatibilidade declarada nos quatro pacotes** · ETS2 1.61.x e 1.62.x. Use o arquivo `.scs` da tabela. O ZIP do código-fonte contém a coleção inteira.
+**Compatibilidade declarada nos cinco pacotes** · ETS2 1.61.x e 1.62.x. Use o arquivo `.scs` da tabela. O ZIP do código-fonte contém a coleção inteira.
 
 ## Instalação
 
@@ -26,14 +27,22 @@ Confira o comprimento e o número de eixos na oficina antes de baixar. Cada carr
 
 ### Scania Touring HD
 
-O [41527](scania/41527/README.md#interior) tem 53 poltronas e o [41528](scania/41528/README.md#interior) tem 57. Os dois trazem poltronas de couro preto com capas brancas, cortina preta e traseira fechada, vermelha por fora e preta por dentro. Os acessórios entram selecionados com a pintura, as capas continuam no lugar se você trocar as poltronas ou as cortinas e a cabine do jogo não é alterada.
+O [41527](scania/41527/README.md#interior) tem 53 poltronas e o [41528](scania/41528/README.md#interior) tem 57. Os dois trazem poltronas de couro preto com capas brancas, cortina preta e traseira fechada, vermelha por fora e preta por dentro. Os acessórios entram selecionados com a pintura, e as capas continuam no lugar se você trocar as poltronas ou as cortinas.
 
 ### MAN Lion’s Coach
 
 O [41529](man/41529/README.md#interior) tem 48 poltronas e o [41530](man/41530/README.md#interior) tem 56. Os dois trazem poltronas pretas com capas brancas, cortina preta e traseira fechada, vermelha por fora e preta por dentro. Os acessórios entram selecionados com a pintura, e as capas continuam no lugar se você trocar as poltronas ou as cortinas.
 
+### Volvo 9700 DD
+
+O [41531](volvo/41531/README.md#interior) tem 79 poltronas em dois andares, de couro preto com capas brancas, cortina preta e traseira fechada. Os acessórios entram selecionados com a pintura, e as capas continuam no lugar se você trocar as poltronas ou as cortinas. É um projeto de ficção, porque a Santa Cruz não opera ônibus de dois andares.
+
+### Portas
+
+Cada arquivo traz um modelo próprio de portas, com as maçanetas pintadas. Ele substitui o modelo de portas daquele ônibus enquanto o mod estiver ativo, também em outras pinturas.
+
 > [!NOTE]
-> Os pacotes 1.0 do 41527, do 41528 e do 41529 foram refeitos. Quem baixou qualquer um deles antes de 22/12/2026 deve baixar de novo.
+> Os pacotes 1.0 do 41527, do 41528, do 41529 e do 41530 foram refeitos em 23/12/2026. Quem baixou qualquer um deles antes dessa data deve baixar de novo.
 
 ## Galeria
 
@@ -46,6 +55,8 @@ Abra uma das imagens para ver as quatro fotos, a ficha técnica e a matriz SVG d
 [![MAN Lion’s Coach · 12,1 m · 4×2 · Santa Cruz 41529](https://raw.githubusercontent.com/heber704/santa-cruz-ets2/main/man/41529/imagens/santa-cruz-41529.jpg)](man/41529/README.md)
 
 [![MAN Lion’s Coach · 13,9 m · 6×2/4 · Santa Cruz 41530](https://raw.githubusercontent.com/heber704/santa-cruz-ets2/main/man/41530/imagens/santa-cruz-41530.jpg)](man/41530/README.md)
+
+[![Volvo 9700 DD · 14,4 m · 6×2/4 · Santa Cruz 41531](https://raw.githubusercontent.com/heber704/santa-cruz-ets2/main/volvo/41531/imagens/santa-cruz-41531.jpg)](volvo/41531/README.md)
 
 ## Integridade
 
@@ -71,4 +82,4 @@ Se a pintura não aparecer, confira a DLC, o comprimento e os eixos. Se o proble
 
 **Heber1Chinchete** · [@heber704](https://github.com/Heber704) · Base preparada no Holymod Studio.
 
-Projeto independente de fã, sem vínculo oficial com Viação Santa Cruz, Scania, MAN ou SCS Software.
+Projeto independente de fã, sem vínculo oficial com Viação Santa Cruz, Scania, MAN, Volvo ou SCS Software.
