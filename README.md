@@ -20,8 +20,8 @@ Confira o comprimento e o número de eixos na oficina antes de baixar. Cada carr
 
 ## Instalação
 
-1. Feche o jogo e retire da pasta de mods as cópias anteriores do mesmo prefixo.
-2. No Windows, copie o arquivo `.scs` sem extrair para `Documentos\Euro Truck Simulator 2\mod`.
+1. Baixe o arquivo `.scs` do ônibus que você quer.
+2. Com o jogo fechado, copie o arquivo `.scs` sem extrair para `Documentos\Euro Truck Simulator 2\mod`.
 3. Abra o **Gerenciador de Mods**, ative a pintura e confirme.
 4. Na oficina, escolha a carroceria da tabela, aplique a pintura e confira os acessórios.
 
@@ -40,9 +40,6 @@ O [41531](volvo/41531/README.md#interior) tem 79 poltronas em dois andares, de c
 ### Portas
 
 Cada arquivo traz um modelo próprio de portas, com as maçanetas pintadas. Ele substitui o modelo de portas daquele ônibus enquanto o mod estiver ativo, também em outras pinturas.
-
-> [!NOTE]
-> Os pacotes 1.0 do 41527, do 41528, do 41529 e do 41530 foram refeitos em 23/12/2026. Quem baixou qualquer um deles antes dessa data deve baixar de novo.
 
 ## Galeria
 

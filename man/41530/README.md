@@ -10,13 +10,10 @@
 
 Pintura para o **MAN Lion’s Coach · 13,9 m · 6×2/4** (três eixos). Requer a DLC Coaches.
 
-1. Baixe o arquivo `.scs` no link acima. Com o jogo fechado, retire as cópias anteriores do 41530 da pasta de mods.
-2. No Windows, copie o arquivo sem extrair para `Documentos\Euro Truck Simulator 2\mod`.
+1. Baixe o arquivo `.scs` no link acima.
+2. Com o jogo fechado, copie o arquivo sem extrair para `Documentos\Euro Truck Simulator 2\mod`.
 3. No Gerenciador de Mods, ative **Santa Cruz 41530 - MAN Lion's Coach 13.9 m 6x2/4 1.0** e confirme.
 4. Na oficina, selecione a carroceria de 13,9 m e escolha a pintura Santa Cruz 41530.
-
-> [!IMPORTANT]
-> O pacote 1.0 foi refeito em 23/12/2026. Se você baixou antes dessa data, baixe de novo e substitua a cópia antiga. O nome e o número da versão são os mesmos.
 
 ## Acessórios
 

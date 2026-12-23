@@ -10,8 +10,8 @@
 
 Pintura para o **Volvo 9700 DD · 14,4 m · 6×2/4** (dois andares, três eixos). Requer a DLC Coaches.
 
-1. Baixe o arquivo `.scs` no link acima. Com o jogo fechado, retire as cópias anteriores do 41531 da pasta de mods.
-2. No Windows, copie o arquivo sem extrair para `Documentos\Euro Truck Simulator 2\mod`.
+1. Baixe o arquivo `.scs` no link acima.
+2. Com o jogo fechado, copie o arquivo sem extrair para `Documentos\Euro Truck Simulator 2\mod`.
 3. No Gerenciador de Mods, ative **Santa Cruz 41531 - Volvo 9700 DD 14.4 m 6x2/4 1.0** e confirme.
 4. Na oficina, selecione o Volvo 9700 DD e escolha a pintura Santa Cruz 41531.
 
